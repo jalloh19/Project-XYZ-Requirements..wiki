@@ -23,11 +23,3 @@ Practice agile principles through backlog management.
 
 Reflect on real-world tools for managing software development requirements.
 
-## 📌 Lab Submission Includes
-GitHub Wiki with documented requirements and reflection.
-
-Active GitHub Issues linked with labels and milestones.
-
-Project Board tracking all requirement statuses.
-
-Screenshots and links for verification.
