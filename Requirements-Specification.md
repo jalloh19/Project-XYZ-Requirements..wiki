@@ -18,6 +18,8 @@ This document outlines the functional and non-functional requirements for the **
 | FR06* | The system shall allow users to view their borrowing history.               |
 | FR07* | The system shall notify users via email about due dates.                    |
 
+![Use case diagram](https://github.com/user-attachments/assets/484a85d3-14f7-4811-a31d-00b6d5d67f3b)
+
 > *Note: FR06 and FR07 are optional features.*
 
 ---
