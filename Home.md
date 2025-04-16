@@ -4,9 +4,6 @@ Welcome to the Project-XYZ-Requirements repository. This project is part of the 
 
 This repository focuses on the requirements engineering process for a sample Library Management System, showcasing how to capture, document, organize, and manage software requirements collaboratively.
 
-# 🧭 Navigation
-📄 Requirements Specification
-
 
 # 🎯 Objectives
 Set up and manage a GitHub repository for software requirements.
