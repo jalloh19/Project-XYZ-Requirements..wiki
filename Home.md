@@ -24,3 +24,12 @@ GitHub Wiki (Documentation)
 GitHub Issues & Labels (Requirement tracking)
 
 GitHub Projects (Kanban board)
+
+# 📌 Lab Submission Includes
+GitHub Wiki with documented requirements and reflection.
+
+Active GitHub Issues linked with labels and milestones.
+
+Project Board tracking all requirement statuses.
+
+Screenshots and links for verification.
